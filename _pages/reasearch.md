@@ -9,12 +9,6 @@ author_profile: true
 
 ## Working papers
 
-***Did Decreasing Residential Segregation Reduce Racial Wealth Inequality?*** <br> 
-[[Working paper, 2026 September][jmp]]<br>
-_Under review_
-
-Following the Fair Housing Act (FHAct), which ended lawful housing discrimination in the US in 1968, racial residential segregation declined rapidly, and Black families started to accumulate housing wealth at a faster pace than Whites. In this paper, I examine whether the FHAct could jointly explain these two phenomena, and I simulate how the FHAct affected racial wealth inequality. I first present three stylized facts, which show that during the 1970s, racial residential segregation started to decline, the relocation of Black families from Black neighborhoods intensified, and average housing wealth increased rapidly among Black families. To investigate whether the FHAct supported these changes, I estimate a heterogeneous agent life-cycle OLG model with spatial equilibrium and endogenous house prices. With this model, I simulate how the FHAct affected families' relocation across neighborhoods, neighborhood-level house prices, and the Black and White wealth distribution. Based on my simulation results, the FHAct could explain the observed relocation patterns, the decreasing residential segregation, and partly the increasing housing wealth of Black families. My results suggest that the FHAct substantially decreased racial wealth inequality at the top while, somewhat unexpectedly, it increased racial wealth inequality between the 2nd and 7th deciles of the wealth distribution. 
-
 ***Does Earlier Return to Work Help Mothers’ Career? Evidence via the Substitution Effect of Parental Leave*** <br> 
 [[Working paper, 2026 May][gyed_extra]] <br>
 _with [Anikó Bíró](https://sites.google.com/site/aniko17biro/), [Lili Márk](https://sites.google.com/view/lilimrk/home?authuser=0), and [Tímea Laura Molnár](https://molnartl.github.io/research/)_ <br>
@@ -28,13 +22,22 @@ _with [Tyler Radler](https://tradler.github.io/) and [Nikhil Rao](https://sites.
 
 If parental resources insure children against negative labor market shocks, access to such informal safety nets might influence children’s decisions of what to study in college. This paper examines how unexpected increases in housing prices affect children’s college major choices. We do this by combining a large survey of United States first-year undergraduates with spatial variation in housing demand growth during the 2000s housing boom. Using variation in the size of the structural break in house prices as an instrument for price changes, we find that overall, unexpected increases in house prices induce first-year students to choose majors that earn more. These effects are concentrated among students from areas with low home-ownership rates, consistent with these students primarily facing a cost of living increase. In contrast, an unexpected increase in house prices induces students from areas with high home-ownership rates to choose majors associated with lower earnings. This pattern is consistent with these students responding to a wealth increase by enrolling in majors that lead to lower-paying careers but potentially better amenities.	
 
+***Did Decreasing Residential Segregation Reduce Racial Wealth Inequality?*** <br> 
+[[Working paper, 2026 September][jmp]]<br>
+
+Following the Fair Housing Act (FHAct), which ended lawful housing discrimination in the US in 1968, racial residential segregation declined rapidly, and Black families started to accumulate housing wealth at a faster pace than Whites. In this paper, I examine whether the FHAct could jointly explain these two phenomena, and I simulate how the FHAct affected racial wealth inequality. I first present three stylized facts, which show that during the 1970s, racial residential segregation started to decline, the relocation of Black families from Black neighborhoods intensified, and average housing wealth increased rapidly among Black families. To investigate whether the FHAct supported these changes, I estimate a heterogeneous agent life-cycle OLG model with spatial equilibrium and endogenous house prices. With this model, I simulate how the FHAct affected families' relocation across neighborhoods, neighborhood-level house prices, and the Black and White wealth distribution. Based on my simulation results, the FHAct could explain the observed relocation patterns, the decreasing residential segregation, and partly the increasing housing wealth of Black families. My results suggest that the FHAct substantially decreased racial wealth inequality at the top while, somewhat unexpectedly, it increased racial wealth inequality between the 2nd and 7th deciles of the wealth distribution. 
+
 
 ## Work in progress
 
-***The  Impact  of  Slum  Clearance  on  the  Cleared:  Evidence  from  US  Public Housing***<br>
-_with [Mel Stephens](https://sites.lsa.umich.edu/mstep/) and [Yvette Zhang](https://economics.yale.edu/people/yvette-zhang)_
+<- ***The  Impact  of  Slum  Clearance  on  the  Cleared:  Evidence  from  US  Public Housing***<br>
+_with [Mel Stephens](https://sites.lsa.umich.edu/mstep/) and [Yvette Zhang](https://economics.yale.edu/people/yvette-zhang)_ ->
 
+***Elderly Labor Supply and Commuting Prime-Age Workers: Evidence from the Austria-Hungary Border ***<br>
+_with [Álmos Telegdy](https://sites.google.com/site/almostelegdyhome/) and Zijian Xiong (Corvinus)_
 
+***The Effect of Bonus Points for Socio-Economic Disadvantage on College Major Choice***<br>
+_with [Zoltán Hermann](https://kti.krtk.hu/kutato/hermann-zoltan/) and [Bence Szabo](https://sites.google.com/view/bence-szabo/)_
 
 
 [jmp]: ../files/zsigmond_palvolgyi_jmp.pdf
