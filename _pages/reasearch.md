@@ -33,10 +33,10 @@ Following the Fair Housing Act (FHAct), which ended lawful housing discriminatio
 <!-- ***The  Impact  of  Slum  Clearance  on  the  Cleared:  Evidence  from  US  Public Housing***<br>
 _with [Mel Stephens](https://sites.lsa.umich.edu/mstep/) and [Yvette Zhang](https://economics.yale.edu/people/yvette-zhang)_ -->
 
-***Elderly Labor Supply and Commuting Prime-Age Workers: Evidence from the Austria-Hungary Border *** <br>
+*** Elderly Labor Supply and Commuting Prime-Age Workers: Evidence from the Austria-Hungary Border *** <br>
 _with [Álmos Telegdy](https://sites.google.com/site/almostelegdyhome/) and Zijian Xiong (Corvinus)_
 
-***The Effect of Bonus Points for Socio-Economic Disadvantage on College Major Choice*** <br>
+*** The Effect of Bonus Points for Socio-Economic Disadvantage on College Major Choice *** <br>
 _with [Zoltán Hermann](https://kti.krtk.hu/kutato/hermann-zoltan/) and [Bence Szabo](https://sites.google.com/view/bence-szabo/)_
 
 
